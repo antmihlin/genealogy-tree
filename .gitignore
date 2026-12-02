@@ -1,0 +1,14 @@
+# Secrets, credentials, and browser/session state (never commit)
+.env
+.env.*
+*cookies*
+*session*
+*.key
+*.pem
+*.p12
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
